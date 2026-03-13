@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio - Futuristic</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <link rel="stylesheet" href="businestools.css">
+  
+
+
+ </head>
+ <body class="h-full font-rajdhani text-white overflow-auto" style="background: linear-gradient(135deg, #0a0a0f 0%, #0f0a1a 50%, #0a0f0f 100%);">
+  <div class="min-h-full w-full grid-background"><!-- Navigation -->
+   <nav class="fixed top-0 left-0 right-0 z-50 glass">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+     <div class="font-orbitron text-xl font-bold neon-text">
+      OP
+     </div>
+     <div class="hidden md:flex gap-8 text-sm tracking-wider">
+      <a href="#hero">HOME</a> <a href="#mini-apps">APPS</a> <a href="#contact">CONTACT</a>
+     </div><a href="#contact" class="px-4 py-2 glass rounded-lg text-cyan-400 border border-cyan-400/30 text-sm hover:bg-cyan-400/10">CONNECT</a>
+    </div>
+   </nav><!-- Hero Section -->
+   <section id="hero" class="min-h-screen flex items-center justify-center relative px-6 pt-20">
+    <div class="absolute top-20 left-10 w-20 h-20 rounded-full bg-cyan-500/10 blur-xl animate-float"></div>
+    <div class="absolute bottom-40 right-20 w-32 h-32 rounded-full bg-purple-500/10 blur-xl animate-float" style="animation-delay: 1s;"></div>
+    <div class="max-w-6xl mx-auto text-center relative z-10">
+     <h1 id="hero-title" class="font-orbitron text-5xl md:text-7xl font-bold mb-4 gradient-text">Business to Web Bridge</h1>
+     <p id="hero-subtitle" class="text-2xl text-gray-200 mb-8">Web Developer &amp; Digital Strategist</p>
+     <p class="text-gray-300 max-w-2xl mx-auto mb-10 text-lg">Transforming business visions into powerful digital experiences.</p><a href="#mini-apps" class="inline-block px-8 py-3 bg-gradient-to-r from-cyan-500 to-purple-500 rounded-lg font-semibold hover:shadow-lg hover:shadow-cyan-500/30 transition-all">VIEW APPS</a>
+    </div>
+   </section>
+   <div class="section-divider max-w-4xl mx-auto"></div><!-- Mini Apps Section - FUTURISTIC -->
+   <section id="mini-apps" class="py-24 px-6 relative">
+    <div class="absolute inset-0 opacity-5">
+     <div class="absolute top-20 left-10 w-40 h-40 bg-cyan-500 rounded-full blur-3xl"></div>
+     <div class="absolute bottom-20 right-10 w-40 h-40 bg-purple-500 rounded-full blur-3xl"></div>
+    </div>
+    <div class="max-w-7xl mx-auto relative z-10">
+     <div class="text-center mb-20">
+      <p class="text-cyan-400 font-orbitron text-sm tracking-widest mb-4 uppercase neon-text">BUSINESS TOOLS &amp; REAL-WORLD DEMOS</p>
+      <h2 id="mini_apps_title_display" class="font-orbitron text-5xl md:text-6xl font-bold gradient-text mb-6">Interactive Mini Applications</h2>
+      <p id="mini_apps_subtitle_display" class="text-gray-200 max-w-4xl mx-auto text-center text-lg leading-relaxed">Professional demos: hotel reservations, digital cafe menus, customer dashboards, shopping carts, project requests, and more – built with modern UI/UX for real business needs</p>
+     </div><!-- 7-Card Grid -->
+     <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8"><!-- 1. Customer Panel -->
+      <div class="premium-card glass-strong rounded-3xl p-10 cursor-pointer neon-border hover:neon-glow-cyan transition-all duration-400 group overflow-hidden" onclick="openModal('userPanel')">
+       <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+       <div class="relative text-center">
+        <div class="text-9xl mb-8 text-cyan-400 drop-shadow-lg group-hover:scale-110 transition-transform duration-300">
+         👤
+        </div>
+        <h3 class="font-orbitron text-2xl font-bold mb-3 bg-gradient-to-r from-cyan-400 to-cyan-300 bg-clip-text text-transparent">Customer Panel</h3>
+        <p class="text-gray-200 text-base">Manage account, wallet, and membership details with real-time balance updates</p>
+       </div>
+      </div><!-- 2. Reservations -->
+      <div class="premium-card glass-strong rounded-3xl p-10 cursor-pointer neon-border hover:neon-glow-pink transition-all duration-400 group overflow-hidden" onclick="openModal('reservation')">
+       <div class="absolute inset-0 bg-gradient-to-br from-pink-500/5 to-purple-500/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+       <div class="relative text-center">
+        <div class="text-9xl mb-8 text-pink-400 drop-shadow-lg group-hover:scale-110 transition-transform duration-300">
+         📅
+        </div>
+        <h3 class="font-orbitron text-2xl font-bold mb-3 bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">Reservations</h3>
+        <p class="text-gray-200 text-base">Book services with date, time selection, and instant confirmation</p>
+       </div>
+      </div><!-- 3. Shopping Cart -->
+      <div class="premium-card glass-strong rounded-3xl p-10 cursor-pointer neon-border hover:neon-glow-purple transition-all duration-400 group overflow-hidden" onclick="openModal('cart')">
+       <div class="absolute inset-0 bg-gradient-to-br from-purple-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+       <div class="relative text-center">
+        <div class="text-9xl mb-8 text-purple-400 drop-shadow-lg group-hover:scale-110 transition-transform duration-300">
+         🛒
+        </div>
+        <h3 class="font-orbitron text-2xl font-bold mb-3 bg-gradient-to-r from-purple-400 to-purple-300 bg-clip-text text-transparent">Shopping Cart</h3>
+        <p class="text-gray-200 text-base">Manage products with quantity controls and real-time cart updates</p>
+       </div>
+      </div><!-- 4. Project Request -->
+      <div class="premium-card glass-strong rounded-3xl p-10 cursor-pointer neon-border hover:neon-glow-yellow transition-all duration-400 group overflow-hidden" onclick="openModal('projectForm')">
+       <div class="absolute inset-0 bg-gradient-to-br from-yellow-500/5 to-orange-500/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+       <div class="relative text-center">
+        <div class="text-9xl mb-8 text-yellow-400 drop-shadow-lg group-hover:scale-110 transition-transform duration-300">
+         📝
+        </div>
+        <h3 class="font-orbitron text-2xl font-bold mb-3 bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">Project Request</h3>
+        <p class="text-gray-200 text-base">Submit project details with form validation and success confirmation</p>
+       </div>
+      </div><!-- 5. Service Orders -->
+      <div class="premium-card glass-strong rounded-3xl p-10 cursor-pointer neon-border hover:neon-glow-green transition-all duration-400 group overflow-hidden" onclick="openModal('serviceOrder')">
+       <div class="absolute inset-0 bg-gradient-to-br from-green-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+       <div class="relative text-center">
+        <div class="text-9xl mb-8 text-green-400 drop-shadow-lg group-hover:scale-110 transition-transform duration-300">
+         🔧
+        </div>
+        <h3 class="font-orbitron text-2xl font-bold mb-3 bg-gradient-to-r from-green-400 to-green-300 bg-clip-text text-transparent">Service Orders</h3>
+        <p class="text-gray-200 text-base">Select and confirm multiple services with price calculation</p>
+       </div>
+      </div><!-- 6. Hotel Booking System -->
+      <div class="premium-card glass-strong rounded-3xl p-10 cursor-pointer neon-border hover:neon-glow-cyan-blue transition-all duration-400 group overflow-hidden" onclick="openModal('hotelBooking')">
+       <div class="absolute inset-0 bg-gradient-to-br from-cyan-500/5 to-blue-500/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+       <div class="relative text-center">
+        <div class="text-9xl mb-8 text-cyan-300 drop-shadow-lg group-hover:scale-110 transition-transform duration-300">
+         🛏️
+        </div>
+        <h3 class="font-orbitron text-2xl font-bold mb-3 bg-gradient-to-r from-cyan-400 to-blue-400 bg-clip-text text-transparent">Hotel Reservation Menu</h3>
+        <p class="text-gray-200 text-base">Full hotel booking with date range, room types, guest form &amp; calendar preview</p>
+       </div>
+      </div><!-- 7. Interactive Cafe Menu -->
+      <div class="premium-card glass-strong rounded-3xl p-10 cursor-pointer neon-border hover:neon-glow-pink-purple transition-all duration-400 group overflow-hidden" onclick="openModal('cafeMenu')">
+       <div class="absolute inset-0 bg-gradient-to-br from-pink-500/5 to-purple-500/5 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+       <div class="relative text-center">
+        <div class="text-9xl mb-8 text-pink-300 drop-shadow-lg group-hover:scale-110 transition-transform duration-300">
+         ☕
+        </div>
+        <h3 class="font-orbitron text-2xl font-bold mb-3 bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent">Interactive Cafe Menu</h3>
+        <p class="text-gray-200 text-base">Digital menu with categories, items, prices, cart &amp; dark-mode kiosk design</p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section><!-- Modal Container -->
+   <div id="modalContainer" class="fixed inset-0 z-50 hidden">
+    <div class="modal-overlay absolute inset-0 bg-black/70" onclick="closeModal()"></div>
+    <div class="modal-content absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-full max-w-2xl max-h-[90vh] overflow-auto glass-strong rounded-3xl p-8"><button onclick="closeModal()" class="absolute top-4 right-4 text-gray-400 hover:text-white text-3xl font-bold leading-none">✕</button>
+     <div id="modalBody"></div>
+    </div>
+   </div>
+   <div class="section-divider max-w-4xl mx-auto"></div><!-- Contact Section -->
+   <section id="contact" class="py-20 px-6">
+    <div class="max-w-7xl mx-auto text-center">
+     <p class="text-cyan-400 font-orbitron text-sm tracking-widest mb-2">GET IN TOUCH</p>
+     <h2 class="font-orbitron text-4xl font-bold gradient-text mb-4">Let's Work Together</h2>
+    </div>
+   </section>
+   <footer class="border-t border-cyan-500/30 py-8 px-6 text-center text-gray-400 text-sm">
+    <p>© 2024 Omid Payanda. Designed &amp; developed with ❤️</p>
+   </footer>
+  </div>
+ <script src="businestools.js"></script>
+</body>
+</html>
+</body>
+</html>
